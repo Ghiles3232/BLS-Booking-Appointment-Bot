@@ -1,0 +1,7 @@
+.env
+*.pyc
+__pycache__/
+slots.json
+bookings.json
+venv/
+.venv/

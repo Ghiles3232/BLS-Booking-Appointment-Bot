@@ -2,8 +2,8 @@
 import uuid
 import json
 from datetime import datetime, timedelta
-from data import SAMPLE_SLOTS_FILE, BOOKINGS_FILE
-from utils import load_json_file, save_json_file
+from Data import SAMPLE_SLOTS_FILE, BOOKINGS_FILE
+from Utils import load_json_file, save_json_file
 
 class BookingSystem:
     def __init__(self):
